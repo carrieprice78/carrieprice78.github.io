@@ -969,6 +969,17 @@
     </item>
     
     <item>
+      <title>PubMed Searching</title>
+      <link>https://carrieprice78.github.io/guides/videos/pubmed-searching/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://carrieprice78.github.io/guides/videos/pubmed-searching/</guid>
+      <description>&lt;p&gt;Short videos showing how to use PubMed, the National Library of Medicine&amp;rsquo;s platform for searching biomedical literature. Watch in order or pick the topic you need from the playlist.&lt;/p&gt;
+&lt;div style=&#34;position:relative;padding-bottom:56.25%;height:0;overflow:hidden;&#34;&gt;
+&lt;iframe style=&#34;position:absolute;top:0;left:0;width:100%;height:100%;&#34; src=&#34;https://www.youtube.com/embed/videoseries?list=PLcZkkMRqDCekkjSHww5LXCQaWPApsrrBl&#34; title=&#34;PubMed Searching video playlist&#34; frameborder=&#34;0&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;</description>
+    </item>
+    
+    <item>
       <title>Screening Tools</title>
       <link>https://carrieprice78.github.io/guides/systematic-reviews/screening-tools/</link>
       <pubDate>Fri, 03 Jun 2022 00:00:00 +0000</pubDate>
@@ -2269,6 +2280,49 @@ CiteScore Rank and Rank Out Of&lt;/p&gt;
 &lt;li&gt;Teixeira da Silva, J. A. (2017). The ethics of peer and editorial requests for self-citation of their work and journal. Armed Forces Medical Journal, India, 73(2), 181–183. 
 &lt;a href=&#34;https://doi.org/10.1016/j.mjafi.2016.11.008&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.1016/j.mjafi.2016.11.008&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>How I Make My Videos</title>
+      <link>https://carrieprice78.github.io/guides/videos/making-videos/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://carrieprice78.github.io/guides/videos/making-videos/</guid>
+      <description>&lt;div style=&#34;position:relative;padding-bottom:56.25%;height:0;overflow:hidden;&#34;&gt;
+&lt;iframe style=&#34;position:absolute;top:0;left:0;width:100%;height:100%;&#34; src=&#34;https://www.youtube.com/embed/4v5ZOY8xXVw&#34; title=&#34;How I make my videos&#34; frameborder=&#34;0&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&#34; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;/div&gt;
+&lt;p&gt;This video walks through how I make my videos. The written steps and tools are below, if you&amp;rsquo;d like to skim or come back to them.&lt;/p&gt;
+&lt;p&gt;Making good instructional videos can be a challenge. I&amp;rsquo;m not a video professional, but I&amp;rsquo;ve learned some free tools to create and maintain my 
+&lt;a href=&#34;https://www.youtube.com/channel/UCMqAATLPshn8Znip6E3QMSw&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;YouTube channel&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;the-steps&#34;&gt;The steps&lt;/h2&gt;
+&lt;h3 id=&#34;step-one&#34;&gt;Step one&lt;/h3&gt;
+&lt;p&gt;Decide what you want to teach, and write a script.&lt;/p&gt;
+&lt;h3 id=&#34;step-two&#34;&gt;Step two&lt;/h3&gt;
+&lt;p&gt;If you want slides, make a slide deck that matches your script. Otherwise, run through your demonstrations to make sure they work.&lt;/p&gt;
+&lt;h3 id=&#34;step-three&#34;&gt;Step three&lt;/h3&gt;
+&lt;p&gt;Record the audio for your script using 
+&lt;a href=&#34;https://www.audacityteam.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Audacity&lt;/a&gt;, a free open source tool.&lt;/p&gt;
+&lt;h3 id=&#34;step-four&#34;&gt;Step four&lt;/h3&gt;
+&lt;p&gt;Play back your recording in Audacity. Edit out long pauses, bloopers, and extra sounds, and redo any parts you aren&amp;rsquo;t happy with. When the audio is ready, export it to an .mp4.&lt;/p&gt;
+&lt;h3 id=&#34;step-five&#34;&gt;Step five&lt;/h3&gt;
+&lt;p&gt;Play back your audio and use 
+&lt;a href=&#34;https://obsproject.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;OBS Studio&lt;/a&gt; to capture your screen. OBS is also free and open source. It usually takes me a couple of tries to get this step right.&lt;/p&gt;
+&lt;h3 id=&#34;step-six&#34;&gt;Step six&lt;/h3&gt;
+&lt;p&gt;Put it all together in a video editor. Cut, trim, and add music or text. When you&amp;rsquo;re ready, export the final video as an .mp4 and publish it on YouTube or anywhere else. Two free editors to try:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.openshot.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;OpenShot&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://shotcut.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Shotcut&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;design&#34;&gt;Design&lt;/h2&gt;
+&lt;p&gt;I sometimes use the free version of 
+&lt;a href=&#34;https://canva.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Canva&lt;/a&gt; to make opening and closing slides, which I export as .png files. I use those slides, along with the fonts and colors I&amp;rsquo;ve chosen for branding, to create a PowerPoint template (.potx or .pptx).&lt;/p&gt;
+&lt;h2 id=&#34;sound&#34;&gt;Sound&lt;/h2&gt;
+&lt;p&gt;Sound quality matters. Early on, I invested in a 
+&lt;a href=&#34;https://www.bhphotovideo.com/c/product/1540109-REG/rode_nt_usb_mini_usb_microphone.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;RODE NT-USB Mini&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;need-help&#34;&gt;Need help?&lt;/h2&gt;
+&lt;p&gt;Many of these tools have communities on YouTube and Reddit that can help you learn the basics and troubleshoot problems.&lt;/p&gt;
 </description>
     </item>
     
