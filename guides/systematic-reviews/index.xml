@@ -142,7 +142,7 @@
     <item>
       <title>Search Tools</title>
       <link>https://carrieprice78.github.io/guides/systematic-reviews/search-tools/</link>
-      <pubDate>Fri, 03 Jun 2022 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/systematic-reviews/search-tools/</guid>
       <description>&lt;p&gt;The following tools will aid in creating a sensitive search that includes the types of articles that would be relevant to your review. Use the tools for mental mapping, discovery, search creation, searching platforms, and search translation.&lt;/p&gt;
 &lt;h2 id=&#34;deduplication&#34;&gt;Deduplication&lt;/h2&gt;
@@ -157,15 +157,20 @@
 &lt;li&gt;
 &lt;a href=&#34;https://app.2dsearch.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;2Dsearch&lt;/a&gt;: an alternative to conventional advanced search. You build queries by combining objects on a two-dimensional canvas instead of typing Boolean strings.&lt;/li&gt;
 &lt;li&gt;
+&lt;a href=&#34;https://mcguinlu.shinyapps.io/medrxivr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;medrxivr&lt;/a&gt;: advanced search and batch export for medRxiv. Documentation is on 
+&lt;a href=&#34;https://mcguinlu.github.io/medrxivr/index.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;
 &lt;a href=&#34;https://www.medsyntax.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Medsyntax&lt;/a&gt;: a free, open-source tool that turns a search&amp;rsquo;s terms, Boolean operators, and brackets into a visual, editable layout, so you can see the structure of your query and catch errors as you build it.&lt;/li&gt;
 &lt;li&gt;
+&lt;a href=&#34;https://meshb.nlm.nih.gov/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MeSH Browser&lt;/a&gt;: shows your preferred MeSH term, its permitted subheadings, related concepts, and tree structure.&lt;/li&gt;
+&lt;li&gt;
 &lt;a href=&#34;https://meshb.nlm.nih.gov/MeSHonDemand&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MeSH on Demand&lt;/a&gt;: identifies MeSH terms in text you submit, and lists similar PubMed articles.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://pairwise-pubmed.streamlit.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pairwise PubMed Search Generator&lt;/a&gt;: give it two lists of terms and it writes every pairwise combination as a PubMed search string.&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubReMiner&lt;/a&gt;: runs your PubMed query and builds frequency tables of the words, journals, and authors in the results.&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://mesh.med.yale.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Yale MeSH Analyzer&lt;/a&gt;: paste in PMIDs to see a grid of how the articles are indexed, which helps pinpoint problems in your strategy.&lt;/li&gt;
-&lt;li&gt;
-&lt;a href=&#34;https://pairwise-pubmed.streamlit.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pairwise PubMed Search Generator&lt;/a&gt;: give it two lists of terms and it writes every pairwise combination as a PubMed search string.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;search-translation&#34;&gt;Search Translation&lt;/h2&gt;
 &lt;ul&gt;

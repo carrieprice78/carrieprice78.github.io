@@ -921,20 +921,6 @@
     </item>
     
     <item>
-      <title>LGBTQIA&#43;</title>
-      <link>https://carrieprice78.github.io/guides/search-filters/lgbtqia/</link>
-      <pubDate>Thu, 26 May 2022 00:00:00 +0000</pubDate>
-      <guid>https://carrieprice78.github.io/guides/search-filters/lgbtqia/</guid>
-      <description>&lt;h2 id=&#34;search-builder-for-lgbtqia&#34;&gt;Search Builder for LGBTQIA&lt;/h2&gt;
-&lt;h3 id=&#34;controlled-vocabulary&#34;&gt;Controlled Vocabulary&lt;/h3&gt;
-&lt;h3 id=&#34;pubmed&#34;&gt;PubMed&lt;/h3&gt;
-&lt;p&gt;&amp;ldquo;bisexuality&amp;rdquo;[mesh] OR &amp;ldquo;health services for transgender persons&amp;rdquo;[mesh] OR &amp;ldquo;homosexuality&amp;rdquo;[mesh] OR &amp;ldquo;homosexuality, male&amp;rdquo;[mesh] OR &amp;ldquo;homosexuality, female&amp;rdquo;[mesh] OR &amp;ldquo;intersex persons&amp;rdquo;[mesh] OR &amp;ldquo;sexual and gender minorities&amp;rdquo;[mesh] OR &amp;ldquo;transgender persons&amp;rdquo;[mesh] OR &amp;ldquo;transsexualism&amp;rdquo;[mesh]&lt;/p&gt;
-&lt;h3 id=&#34;keywords&#34;&gt;Keywords&lt;/h3&gt;
-&lt;p&gt;agender* OR allosexual* OR androgyn* OR androsexual* OR asexual* OR bigender* OR bisexual* OR cis OR cisgender* OR cismale OR cisfemale OR demisexual* OR f2m OR FTM OR f to m OR female to male OR gay OR gender minorit* OR gender nonconforming OR gender minority OR gynosexual* OR hermaphrod* OR homosexual* OR intergender* OR inter gender* OR intersex* OR LBG OR LBGT OR LBGTQ OR LBGTQIA OR LGB OR LGBT OR LBGTQ OR LBGTQIA OR lesbian* OR m2f OR MTF OR M to F OR male to female OR monoamorous OR monosexual* OR nonbinary OR non binary OR pangender* OR pansexual* OR polyamorous OR polysexual* OR queer* OR sexual minorit* OR trans OR transgender* OR transsexual* OR trans gender OR transmasculin* OR transfeminin* OR trans sexual* OR trans masculin* OR trans feminin*&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
       <title>Which Databases to Search?</title>
       <link>https://carrieprice78.github.io/guides/expert-searching/which-database/</link>
       <pubDate>Thu, 26 May 2022 00:00:00 +0000</pubDate>
@@ -1178,11 +1164,47 @@
       <link>https://carrieprice78.github.io/guides/search-filters/methodological-filters/</link>
       <pubDate>Thu, 26 May 2022 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/search-filters/methodological-filters/</guid>
-      <description>&lt;h2 id=&#34;existing-filters&#34;&gt;Existing Filters&lt;/h2&gt;
+      <description>&lt;hr&gt;
+&lt;p&gt;title: Methodological Filters
+linktitle:  Methodological Filters
+toc: true
+type: docs
+date: 2022-05-26
+draft: false
+menu:
+search-filters:
+#parent: Topics
+weight: 10&lt;/p&gt;
+&lt;h1 id=&#34;prevnext-pager-order-if-docs_section_pager-enabled-in-paramstoml&#34;&gt;Prev/next pager order (if &lt;code&gt;docs_section_pager&lt;/code&gt; enabled in &lt;code&gt;params.toml&lt;/code&gt;)&lt;/h1&gt;
+&lt;h2 id=&#34;weight-10&#34;&gt;weight: 10&lt;/h2&gt;
+&lt;p&gt;Filters for finding studies by design or by the type of question. Always check a filter&amp;rsquo;s source for how it was developed and tested.&lt;/p&gt;
+&lt;h2 id=&#34;existing-filters&#34;&gt;Existing Filters&lt;/h2&gt;
+&lt;h3 id=&#34;clinical-question-types&#34;&gt;Clinical Question Types&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://pubmed.ncbi.nlm.nih.gov/clinical/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubMed Clinical Queries&lt;/a&gt;: built-in filters for therapy, diagnosis, etiology, prognosis, and clinical prediction guides, each with a broad (sensitive) and narrow (specific) version. For every category except therapy, consider running both versions, since narrow can retrieve records that broad misses.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://hiru.mcmaster.ca/hiru/HIRU_Hedges_home.aspx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;McMaster Health Information Research Unit (HIRU) Hedges&lt;/a&gt;: the research behind many clinical filters, including therapy, diagnosis, prognosis, review, causation, economics, and clinical prediction guides.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;diagnostic-studies&#34;&gt;Diagnostic Studies&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.sign.ac.uk/assets/search-filters-diagnostic-studies.docx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SIGN diagnostic studies filter&lt;/a&gt;: adapted from the McMaster filter (downloads as a Word file).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;economic-evaluations&#34;&gt;Economic Evaluations&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://searchfilters.cadth.ca/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CADTH Database Search Filters&lt;/a&gt;: includes economic evaluations, health technology assessments, and health utilities and quality of life.&lt;/li&gt;
+&lt;/ul&gt;
 &lt;h3 id=&#34;guidelines&#34;&gt;Guidelines&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/guidelines?authuser=0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify Guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/guidelines&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify Guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;health-services-research&#34;&gt;Health Services Research&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.cmaj.ca/content/171/10/1179&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Wilczynski et al. (2004): optimal search strategies for health services research in MEDLINE&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;miscellaneous&#34;&gt;Miscellaneous&lt;/h3&gt;
 &lt;ul&gt;
@@ -1190,33 +1212,45 @@
 &lt;a href=&#34;https://bestpractice.bmj.com/info/us/toolkit/learn-ebm/study-design-search-filters/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;BMJ Study Design Search Filters&lt;/a&gt;: includes SR, RCT, cohort, case-control, case series, case study, adverse effects&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://searchfilters.cadth.ca/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CADTH Database Search Filters&lt;/a&gt;: includes SR, RCT, guidelines, economics&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.sign.ac.uk/what-we-do/methodology/search-filters&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SIGN search filters&lt;/a&gt;: filters for most study designs, written for Ovid MEDLINE, Embase, and CINAHL&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://pmc.ncbi.nlm.nih.gov/articles/PMC8608173&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Validated study design filters for guideline projects in PubMed and Embase.com&lt;/a&gt;: filters for systematic reviews, observational studies, and intervention studies, adapted and validated for guideline work&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;observational-studies&#34;&gt;Observational Studies&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.sign.ac.uk/assets/search-filters-observational-studies.docx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SIGN observational studies filter&lt;/a&gt;: developed in-house by SIGN (downloads as a Word file).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;randomized-controlled-trials&#34;&gt;Randomized Controlled Trials&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://handbook-5-1.cochrane.org/chapter_6/6_4_11_1_the_cochrane_highly_sensitive_search_strategies_for.htm&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cochrane Highly Sensitive Search Strategies for PubMed from the 2008 version Cochrane Handbook&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://training.cochrane.org/handbook/current/chapter-04-technical-supplement-searching-and-selecting-studies&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cochrane Highly Sensitive Search Strategy for RCTs, in the Cochrane Handbook Chapter 4 technical supplement&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://community.cochrane.org/search-filters&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Embase Search Strategy for finding RCTs from Cochrane Community&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://work.cochrane.org/psycinfo&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PsycINFO Search Strategy for finding RCTs from the Cochrane Work group&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/rcts?authuser=0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify RCTs&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/rcts&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify RCTs&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;systematic-reviews&#34;&gt;Systematic Reviews&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/systematic-reviews?authuser=0&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify Systematic Reviews&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-resource/home/systematic-reviews&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;ISSG Filters to Identify Systematic Reviews&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.sign.ac.uk/assets/search-filters-systematic-reviews.docx&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SIGN systematic reviews filter&lt;/a&gt;: adapted from the McMaster filter (downloads as a Word file).&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id=&#34;search-builder-for-guidelines&#34;&gt;Search Builder for Guidelines&lt;/h2&gt;
-&lt;h3 id=&#34;controlled-vocabulary&#34;&gt;Controlled Vocabulary&lt;/h3&gt;
-&lt;h4 id=&#34;pubmed&#34;&gt;PubMed&lt;/h4&gt;
-&lt;p&gt;&amp;ldquo;guideline&amp;rdquo;[pt] OR &amp;ldquo;practice guideline&amp;rdquo;[pt] OR &amp;ldquo;consensus&amp;rdquo;[mesh] OR &amp;ldquo;consensus development conference, nih&amp;rdquo;[mesh] OR &amp;ldquo;consensus development conference&amp;rdquo;[pt] OR &amp;ldquo;delphi technique&amp;rdquo;[mesh]&lt;/p&gt;
-&lt;h4 id=&#34;embase&#34;&gt;Embase&lt;/h4&gt;
-&lt;p&gt;&amp;lsquo;practice guideline&amp;rsquo;/de OR &amp;lsquo;clinical pathway&amp;rsquo;/exp OR &amp;lsquo;clinical protocol&amp;rsquo;/exp OR &amp;lsquo;consensus development&amp;rsquo;/exp OR &amp;lsquo;delphi study&amp;rsquo;/exp OR &amp;lsquo;good clinical practice&amp;rsquo;/exp OR &amp;rsquo;nursing care plan&amp;rsquo;/exp OR &amp;rsquo;nursing protocol&amp;rsquo;/exp&lt;/p&gt;
-&lt;h4 id=&#34;cinahl&#34;&gt;CINAHL&lt;/h4&gt;
-&lt;p&gt;MH &amp;ldquo;practice guidelines&amp;rdquo; OR MH &amp;ldquo;delphi technique&amp;rdquo;&lt;/p&gt;
-&lt;h2 id=&#34;keywords&#34;&gt;Keywords&lt;/h2&gt;
-&lt;p&gt;appropriate use OR appropriateness OR care plan OR care plans OR consensus OR delphi method OR delphi methods OR delphi methodology OR delphi methodologies OR delphi technique OR delphi techniques OR delphi study OR delphi studies OR guidance OR guideline* OR guide line OR guide lines OR pathway OR position statement OR position statements OR protocol OR standard of care OR standards of care&lt;/p&gt;
+&lt;h2 id=&#34;published-qualitative-research-filters&#34;&gt;Published Qualitative Research Filters&lt;/h2&gt;
+&lt;p&gt;These filters were developed and tested by researchers, and their performance is reported in the papers. Check the paper before relying on one.&lt;/p&gt;
+&lt;h3 id=&#34;medline&#34;&gt;MEDLINE&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://experts.mcmaster.ca/scholarly-works/848168&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Wong, Wilczynski, and Haynes: optimal search strategies for qualitative studies in MEDLINE&lt;/a&gt;: developed against a hand search of 161 core health care journals for the publishing year 2000, so the filter may not reflect more recent indexing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;cinahl&#34;&gt;CINAHL&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;[Wilczynski, Marks, and Haynes&lt;/li&gt;
+&lt;/ul&gt;
 </description>
     </item>
     
@@ -1432,7 +1466,7 @@
     <item>
       <title>Search Tools</title>
       <link>https://carrieprice78.github.io/guides/systematic-reviews/search-tools/</link>
-      <pubDate>Fri, 03 Jun 2022 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/systematic-reviews/search-tools/</guid>
       <description>&lt;p&gt;The following tools will aid in creating a sensitive search that includes the types of articles that would be relevant to your review. Use the tools for mental mapping, discovery, search creation, searching platforms, and search translation.&lt;/p&gt;
 &lt;h2 id=&#34;deduplication&#34;&gt;Deduplication&lt;/h2&gt;
@@ -1447,15 +1481,20 @@
 &lt;li&gt;
 &lt;a href=&#34;https://app.2dsearch.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;2Dsearch&lt;/a&gt;: an alternative to conventional advanced search. You build queries by combining objects on a two-dimensional canvas instead of typing Boolean strings.&lt;/li&gt;
 &lt;li&gt;
+&lt;a href=&#34;https://mcguinlu.shinyapps.io/medrxivr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;medrxivr&lt;/a&gt;: advanced search and batch export for medRxiv. Documentation is on 
+&lt;a href=&#34;https://mcguinlu.github.io/medrxivr/index.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;GitHub&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;
 &lt;a href=&#34;https://www.medsyntax.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Medsyntax&lt;/a&gt;: a free, open-source tool that turns a search&amp;rsquo;s terms, Boolean operators, and brackets into a visual, editable layout, so you can see the structure of your query and catch errors as you build it.&lt;/li&gt;
 &lt;li&gt;
+&lt;a href=&#34;https://meshb.nlm.nih.gov/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MeSH Browser&lt;/a&gt;: shows your preferred MeSH term, its permitted subheadings, related concepts, and tree structure.&lt;/li&gt;
+&lt;li&gt;
 &lt;a href=&#34;https://meshb.nlm.nih.gov/MeSHonDemand&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;MeSH on Demand&lt;/a&gt;: identifies MeSH terms in text you submit, and lists similar PubMed articles.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://pairwise-pubmed.streamlit.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pairwise PubMed Search Generator&lt;/a&gt;: give it two lists of terms and it writes every pairwise combination as a PubMed search string.&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubReMiner&lt;/a&gt;: runs your PubMed query and builds frequency tables of the words, journals, and authors in the results.&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://mesh.med.yale.edu/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Yale MeSH Analyzer&lt;/a&gt;: paste in PMIDs to see a grid of how the articles are indexed, which helps pinpoint problems in your strategy.&lt;/li&gt;
-&lt;li&gt;
-&lt;a href=&#34;https://pairwise-pubmed.streamlit.app/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pairwise PubMed Search Generator&lt;/a&gt;: give it two lists of terms and it writes every pairwise combination as a PubMed search string.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;search-translation&#34;&gt;Search Translation&lt;/h2&gt;
 &lt;ul&gt;
@@ -1505,12 +1544,16 @@
       <link>https://carrieprice78.github.io/guides/search-filters/tests-measures/</link>
       <pubDate>Thu, 26 May 2022 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/search-filters/tests-measures/</guid>
-      <description>&lt;h2 id=&#34;search-builder-for-slp&#34;&gt;Search Builder for SLP&lt;/h2&gt;
-&lt;h3 id=&#34;controlled-vocabulary&#34;&gt;Controlled Vocabulary&lt;/h3&gt;
-&lt;h4 id=&#34;pubmed&#34;&gt;PubMed&lt;/h4&gt;
-&lt;p&gt;&amp;ldquo;data collection&amp;rdquo;[mesh:noexp] OR &amp;ldquo;surveys and questionnaires&amp;rdquo;[mesh:noexp] OR &amp;ldquo;reference values&amp;rdquo;[mesh:noexp]&lt;/p&gt;
-&lt;h3 id=&#34;keywords&#34;&gt;Keywords&lt;/h3&gt;
-&lt;p&gt;index OR indexes OR indice OR interview* OR instrument* OR measure* OR questionnaire* OR rubric* OR scale* OR score* OR survey* OR test OR tests OR tool OR tools&lt;/p&gt;
+      <description>&lt;h2 id=&#34;published-filters&#34;&gt;Published Filters&lt;/h2&gt;
+&lt;p&gt;These filters were developed and tested by researchers, and their performance is reported in the papers. Check the paper before relying on one.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.cosmin.nl/tools/pubmed-search-filters/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;COSMIN measurement properties filter (PubMed)&lt;/a&gt;: a highly sensitive version and a more precise version. In the paper, the sensitive filter had a sensitivity of 97.4% and a precision of 4.4%.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://doi.org/10.1007/s11136-009-9528-5&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Terwee et al. (2009), the paper behind the COSMIN filter&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;COSMIN&amp;rsquo;s translations of this filter for CINAHL, Embase.com, and Ovid are listed on the [ISSG Search Filters Resource](
+&lt;a href=&#34;https://sites.google.com/a/york.ac.uk/issg-search-filters-res&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://sites.google.com/a/york.ac.uk/issg-search-filters-res&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     
