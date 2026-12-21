@@ -5,7 +5,7 @@
     <link>https://carrieprice78.github.io/</link>
       <atom:link href="https://carrieprice78.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Carrie Price, MLS</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2026 Carrie Price</copyright><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://carrieprice78.github.io/images/icon_hu807a032b7df48c2e5a4107558c51b2a3_30804_512x512_fill_lanczos_center_3.png</url>
       <title>Carrie Price, MLS</title>
@@ -1046,6 +1046,8 @@
 &lt;a href=&#34;https://youtu.be/g6gDvqL_MkM&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Use the NLM Catalog to Find Journals In Your Subject Area&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://youtu.be/DuWbeupmm2U&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Use PubReMiner for Word Frequency Analysis and More&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://youtu.be/i-0pxXYLE68&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Make Links in Excel for PubMed or Other Bibliographic Records&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;tools-built-for-pubmed-by-others&#34;&gt;Tools Built for PubMed by Others&lt;/h3&gt;
 &lt;ul&gt;
@@ -1053,8 +1055,6 @@
 &lt;a href=&#34;https://youtu.be/m0XRxDcag6I&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PubData2XL&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://youtu.be/32i0SO0LwPI&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Pairwise PubMed Generator&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;
-&lt;a href=&#34;https://youtu.be/i-0pxXYLE68&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Make Links in Excel for PubMed or Other Bibliographic Records&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;translating-and-reporting&#34;&gt;Translating and reporting&lt;/h3&gt;
 &lt;ul&gt;
@@ -1900,67 +1900,75 @@ Optional: if you have a YouTube playlist for the series, remove the comment mark
       <link>https://carrieprice78.github.io/guides/open-access/journal-quality/</link>
       <pubDate>Wed, 12 Aug 2020 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/open-access/journal-quality/</guid>
-      <description>&lt;h2 id=&#34;assessing-journal-quality&#34;&gt;Assessing Journal Quality&lt;/h2&gt;
+      <description>&lt;p&gt;Choosing where to publish, and keeping control of your work once you do. Start with the tools below to compare journals, then check your rights before you sign anything.&lt;/p&gt;
+&lt;h2 id=&#34;assessing-journal-quality&#34;&gt;Assessing Journal Quality&lt;/h2&gt;
+&lt;p&gt;No single number tells you whether a journal is a good fit. Compare a few measures, and read the journal&amp;rsquo;s own scope and editorial policies too.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Cabells Scholarly Analytics
-Provides a variety of journal metrics, including impact factor, altmetrics (online mentions), review time, acceptance rate, etc. Includes a feature for side-by-side journal comparisons.&lt;/li&gt;
-&lt;li&gt;InCites™ Journal Citation Reports® (Users must create an account for initial login)
-Find a variety of metrics for journal quality, including impact factor, immediacy index, Eigenfactor score, and article influence score. Searchable by journal name and browsable by research category.&lt;/li&gt;
-&lt;li&gt;SCImago Journal &amp;amp; Country Rank
-Access journal rankings based on citation data from the Scopus database. Journals can be grouped by major thematic areas and specific subject categories.&lt;/li&gt;
-&lt;li&gt;Scopus&lt;/li&gt;
-&lt;li&gt;In search results, click on the journal title to view journal metrics. Scopus will give you SJR (SCImago Journal Rank), IPP (Impact per Publication), and SNIP (Source Normalized Impact per Paper) measurements.&lt;/li&gt;
-&lt;li&gt;Web of Science
-In search results, click on the journal title to view journal metrics. In Web of Science, you will view its IF (Impact Factor) and JCR (Journal Citation Reports) rankings.&lt;/li&gt;
-&lt;li&gt;The Directory of Open Access Journals
-The DOAJ is a community-curated online directory that indexes and provides access to high quality, open access, peer-reviewed journals.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www2.cabells.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cabells Scholarly Analytics&lt;/a&gt;: journal metrics such as impact factor, altmetrics (online mentions), review time, and acceptance rate, with side-by-side journal comparisons. Usually available through a library subscription.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://jcr.clarivate.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Journal Citation Reports (Clarivate)&lt;/a&gt;: impact factor, immediacy index, Eigenfactor score, and article influence score. Search by journal name or browse by research category. You must create an account for your first login.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.scimagojr.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SCImago Journal &amp;amp; Country Rank&lt;/a&gt;: free journal rankings based on citation data from Scopus. Group journals by broad thematic area or specific subject category.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.scopus.com/sources&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Scopus&lt;/a&gt;: click a journal title in your search results to see its CiteScore, SJR (SCImago Journal Rank), and SNIP (Source Normalized Impact per Paper).&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://www.webofscience.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Web of Science&lt;/a&gt;: click a journal title in your search results to see its Impact Factor and Journal Citation Reports rankings.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://doaj.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Directory of Open Access Journals (DOAJ)&lt;/a&gt;: a community-curated directory of high quality, open access, peer-reviewed journals.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;selecting-a-journal&#34;&gt;Selecting a Journal&lt;/h2&gt;
 &lt;h3 id=&#34;manuscript-matching-tools&#34;&gt;Manuscript Matching Tools&lt;/h3&gt;
+&lt;p&gt;Paste in your title and abstract, and these tools suggest journals that publish similar work.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://jane.biosemantics.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Journal/Author Name Estimator&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;http://jane.biosemantics.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;JANE (Journal/Author Name Estimator)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://www.journalguide.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;JournalGuide&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;a href=&#34;https://spi-hub.app.vumc.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Scholarly Publishing Information Hub (SPI-Hub)&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://journalsuggester.springer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Springer Journal Suggester&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://journalsuggester.springer.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Springer Journal Suggester&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://journalfinder.elsevier.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Elsevier Journal Finder&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://journalfinder.elsevier.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Elsevier Journal Finder&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Empower yourself&lt;/strong&gt; by using:&lt;/p&gt;
+&lt;h3 id=&#34;check-before-you-submit&#34;&gt;Check Before You Submit&lt;/h3&gt;
+&lt;p&gt;Empower yourself by using:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://thinkchecksubmit.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Think, Check, Submit&lt;/a&gt; Checklist to identify trusted journals and publishers&lt;/li&gt;
+&lt;a href=&#34;https://thinkchecksubmit.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Think. Check. Submit.&lt;/a&gt;: a checklist to help you identify trusted journals and publishers.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://thinkcheckattend.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Think, Check, Attend&lt;/a&gt; Site and 
-&lt;a href=&#34;https://www.surveymonkey.com/r/GWDXFGM&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Conference Checker&lt;/a&gt; to judge the legitimacy of a conference&lt;/li&gt;
+&lt;a href=&#34;https://thinkcheckattend.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Think. Check. Attend.&lt;/a&gt;: a site and 
+&lt;a href=&#34;https://www.surveymonkey.com/r/GWDXFGM&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;conference checker&lt;/a&gt; to help you judge whether a conference is legitimate.&lt;/li&gt;
+&lt;li&gt;
+&lt;a href=&#34;https://publicationethics.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;COPE (Committee on Publication Ethics)&lt;/a&gt;: check whether a journal or publisher is a 
+&lt;a href=&#34;https://members.publicationethics.org/members&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;COPE member&lt;/a&gt;. Membership means they&amp;rsquo;ve committed to following COPE&amp;rsquo;s ethical standards, so treat it as one signal among several, not a guarantee of quality. COPE also publishes 
+&lt;a href=&#34;https://publicationethics.org/guidance&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;guidance&lt;/a&gt; on topics like authorship disputes and retractions.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id=&#34;unsure-of-your-rights-as-an-author&#34;&gt;Unsure of your rights as an author?&lt;/h2&gt;
+&lt;h2 id=&#34;know-your-rights-as-an-author&#34;&gt;Know Your Rights as an Author&lt;/h2&gt;
 &lt;p&gt;
-&lt;a href=&#34;http://www.sherpa.ac.uk/romeo/search.php&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SHERPA/RoMEO&lt;/a&gt; will guide you through your rights to archive various versions of your research.&lt;/p&gt;
-&lt;p&gt;Researchers often publish in journals that may ask for complete transfer of the author’s copyright to the journal. Many researchers might not know they have more rights than they think: as the author of a work you are the copyright holder unless and until you transfer the copyright to someone else in a signed agreement.&lt;/p&gt;
+&lt;a href=&#34;https://openpolicyfinder.jisc.ac.uk/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Open Policy Finder&lt;/a&gt; (formerly Sherpa Romeo) will guide you through your rights to archive the different versions of your research. Search by journal title to see what each publisher allows for the submitted, accepted, and published versions of your article.&lt;/p&gt;
+&lt;p&gt;Researchers often publish in journals that ask for a complete transfer of the author&amp;rsquo;s copyright. Many researchers don&amp;rsquo;t realize they have more rights than they think: as the author of a work, you are the copyright holder unless and until you transfer the copyright to someone else in a signed agreement.&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Assigning your rights matters. Normally, the copyright holder possesses the exclusive rights of reproduction, distribution, public performance, public display, and modification of the original work. An author who has transferred copyright without retaining these rights must ask permission unless the use is one of the statutory exemptions in copyright law.&lt;/li&gt;
-&lt;li&gt;The copyright holder controls the work. Decisions concerning use of the work, such as distribution, access, pricing, updates, and any use restrictions belong to the copyright holder. Authors who have transferred their copyright without retaining any rights may not be able to place the work on course websites, copy it for students or colleagues, deposit the work in a public online archive, or reuse portions in a subsequent work. That’s why it is important to retain the rights you need.&lt;/li&gt;
-&lt;li&gt;Transferring copyright doesn’t have to be all or nothing. The law allows you to transfer copyright while holding back rights for yourself and others. This is the compromise that the SPARC Author Addendum helps you to achieve.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Assigning your rights matters.&lt;/strong&gt; Normally, the copyright holder has the exclusive rights of reproduction, distribution, public performance, public display, and modification of the original work. An author who has transferred copyright without retaining these rights must ask permission, unless the use is one of the statutory exemptions in copyright law.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The copyright holder controls the work.&lt;/strong&gt; Decisions about distribution, access, pricing, updates, and any use restrictions belong to the copyright holder. Authors who transfer their copyright without keeping any rights may not be able to place the work on course websites, copy it for students or colleagues, deposit it in a public online archive, or reuse portions in a later work. That&amp;rsquo;s why it&amp;rsquo;s important to retain the rights you need.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transferring copyright doesn&amp;rsquo;t have to be all or nothing.&lt;/strong&gt; The law allows you to transfer copyright while holding back rights for yourself and others. This is the compromise the SPARC Author Addendum helps you reach.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;sub&gt;Adapted from SPARC’s “Author Rights: Using the SPARC Author Addendum,” licensed under a CC BY 4.0 license.&lt;/sub&gt;&lt;/p&gt;
-&lt;h3 id=&#34;the-sparc-author-addendumhttpssparcopenorgour-workauthor-rights&#34;&gt;
-&lt;a href=&#34;https://sparcopen.org/our-work/author-rights/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;The SPARC Author Addendum&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;This is a legal instrument that you can use to modify your copyright transfer agreements with non-open access journal publishers. It allows you to select which individual rights out of the bundle of copyrights you want to keep, such as&lt;/p&gt;
+&lt;p&gt;&lt;sub&gt;Adapted from SPARC&amp;rsquo;s &amp;ldquo;Author Rights: Using the SPARC Author Addendum,&amp;rdquo; licensed under a CC BY 4.0 license.&lt;/sub&gt;&lt;/p&gt;
+&lt;h3 id=&#34;the-sparc-author-addendum&#34;&gt;The SPARC Author Addendum&lt;/h3&gt;
+&lt;p&gt;The 
+&lt;a href=&#34;https://sparcopen.org/our-work/author-rights/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;SPARC Author Addendum&lt;/a&gt; is a legal instrument you can use to modify the copyright transfer agreement from a non-open access journal publisher. It lets you choose which rights, out of the bundle of copyrights, you want to keep, such as:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Distributing copies in teaching and research&lt;/li&gt;
 &lt;li&gt;Posting the article on a personal or institutional website&lt;/li&gt;
 &lt;li&gt;Creating derivative works&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id=&#34;authors-alliance-resourceshttpswwwauthorsallianceorgresources&#34;&gt;
-&lt;a href=&#34;https://www.authorsalliance.org/resources/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Authors Alliance Resources&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;The Authors Alliance also provides several rights reversion resources designed to help authors take back control copyrights and make works newly available in the ways authors want.&lt;/p&gt;
+&lt;h3 id=&#34;authors-alliance-resources&#34;&gt;Authors Alliance Resources&lt;/h3&gt;
+&lt;p&gt;
+&lt;a href=&#34;https://www.authorsalliance.org/resources/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Authors Alliance&lt;/a&gt; also offers rights reversion resources, designed to help authors take back control of their copyrights and make works newly available in the ways they want:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Understanding and Negotiating Publication Contracts&lt;/li&gt;
-&lt;li&gt;Negotiation sucess stories for author-friendly publication contract terms&lt;/li&gt;
+&lt;li&gt;Understanding and negotiating publication contracts&lt;/li&gt;
+&lt;li&gt;Success stories for negotiating author-friendly contract terms&lt;/li&gt;
 &lt;li&gt;A model author-publisher contract (digital scholarship)&lt;/li&gt;
 &lt;/ul&gt;
 </description>
@@ -2121,42 +2129,46 @@ The DOAJ is a community-curated online directory that indexes and provides acces
       <link>https://carrieprice78.github.io/guides/open-access/writing-resources/</link>
       <pubDate>Wed, 12 Aug 2020 00:00:00 +0000</pubDate>
       <guid>https://carrieprice78.github.io/guides/open-access/writing-resources/</guid>
-      <description>&lt;h2 id=&#34;better-posters&#34;&gt;Better Posters&lt;/h2&gt;
+      <description>&lt;p&gt;Tools and references for writing up your research, presenting it, and formatting it the way your target journal expects.&lt;/p&gt;
+&lt;h2 id=&#34;better-posters&#34;&gt;Better Posters&lt;/h2&gt;
+&lt;p&gt;Clear, uncluttered posters get read. These resources show a newer approach that puts your main finding front and center.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://betterposters.blogspot.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Better Posters Blog&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://betterposters.blogspot.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Better Posters Blog&lt;/a&gt;: tips and research on designing conference posters, from the author of the book &lt;em&gt;Better Posters&lt;/em&gt;.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://osf.io/ef53g/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Better Scientific Poster on OSF&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://osf.io/ef53g/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Better Scientific Poster on OSF&lt;/a&gt;: Mike Morrison&amp;rsquo;s original #betterposter template and instructions.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://convention.apa.org/blog/rethinking-the-science-poster&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;APA 2020 Poster Template&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;
-&lt;a href=&#34;https://www.cochrane.org/news/betterposter-templates-cochrane-colloquium-attendees&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Cochrane Collaboration Better Poster Templates&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://www.cochrane.org/about-us/news/complexity-clarity-research-shows-benefit-betterposter-templates-cochrane-colloquium&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;From complexity to clarity: research on #betterposter templates at the Cochrane Colloquium&lt;/a&gt;: an interview about how well the templates worked in practice.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;writing-help&#34;&gt;Writing Help&lt;/h2&gt;
+&lt;h3 id=&#34;websites&#34;&gt;Websites&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://www.quickanddirtytips.com/grammar-girl&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Grammar Girl&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://www.quickanddirtytips.com/grammar-girl&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Grammar Girl&lt;/a&gt;: quick answers to grammar, punctuation, and usage questions.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://writingcenter.fas.harvard.edu/pages/resources&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Harvard College Writing Center&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://writingcenter.fas.harvard.edu/pages/resources&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Harvard College Writing Center&lt;/a&gt;: free handouts on structuring arguments, revising, and more.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://owl.purdue.edu/owl/purdue_owl.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Purdue Online Writing Lab (OWL)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Hoogenboom, B. J., &amp;amp; Manske, R. C. (2012). How to write a scientific article. International journal of sports physical therapy, 7(5), 512–517. 
-&lt;a href=&#34;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474301/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474301/&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Iskander, J. K., Wolicki, S. B., Leeb, R. T., &amp;amp; Siegel, P. Z. (2018). Successful Scientific Writing and Publishing: A Step-by-Step Approach. Preventing chronic disease, 15, E79. 
-&lt;a href=&#34;https://doi.org/10.5888/pcd15.180085&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://doi.org/10.5888/pcd15.180085&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://owl.purdue.edu/owl/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Purdue Online Writing Lab (OWL)&lt;/a&gt;: guidance on writing, grammar, and citation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;articles-on-writing-a-scientific-paper&#34;&gt;Articles on Writing a Scientific Paper&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Hoogenboom BJ, Manske RC. 
+&lt;a href=&#34;https://pmc.ncbi.nlm.nih.gov/articles/PMC3474301/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;How to write a scientific article&lt;/a&gt;. &lt;em&gt;International Journal of Sports Physical Therapy&lt;/em&gt;. 2012;7(5):512-517.&lt;/li&gt;
+&lt;li&gt;Iskander JK, Wolicki SB, Leeb RT, Siegel PZ. 
+&lt;a href=&#34;https://doi.org/10.5888/pcd15.180085&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Successful scientific writing and publishing: a step-by-step approach&lt;/a&gt;. &lt;em&gt;Preventing Chronic Disease&lt;/em&gt;. 2018;15:E79.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;style-guides&#34;&gt;Style Guides&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://www.amamanualofstyle.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;AMA Manual of Style&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://academic.oup.com/amamanualofstyle&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;AMA Manual of Style&lt;/a&gt;: the American Medical Association&amp;rsquo;s style guide for medical and scientific writing. Usually through a library subscription.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://apastyle.apa.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;APA Style CENTRAL&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://apastyle.apa.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;APA Style&lt;/a&gt;: the American Psychological Association&amp;rsquo;s official site, with guides to citations, formatting, and writing.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://www.ncbi.nlm.nih.gov/books/NBK7256/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Citing Medicine: The NLM Style Guide for Authors, Editors, and Publishers&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://www.ncbi.nlm.nih.gov/books/NBK7256/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Citing Medicine: The NLM Style Guide for Authors, Editors, and Publishers&lt;/a&gt;: the National Library of Medicine&amp;rsquo;s guide to citing medical literature.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;http://mulford.utoledo.edu/instr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Instructions to Authors in the Health Sciences&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://libguides.utoledo.edu/az/i2a&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Instructions to Authors in the Health Sciences&lt;/a&gt;: look up a journal&amp;rsquo;s author instructions, maintained by the University of Toledo libraries.&lt;/li&gt;
 &lt;li&gt;
-&lt;a href=&#34;https://www.scientificstyleandformat.org/Home.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Scientific Style and Format: The CSE Manual for Authors, Editors, and Publishers&lt;/a&gt;&lt;/li&gt;
+&lt;a href=&#34;https://www.scientificstyleandformat.org/Home.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Scientific Style and Format: The CSE Manual for Authors, Editors, and Publishers&lt;/a&gt;: the Council of Science Editors&amp;rsquo; style manual.&lt;/li&gt;
 &lt;/ul&gt;
 </description>
     </item>
